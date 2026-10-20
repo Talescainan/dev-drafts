@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Despesas Pessoais</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Despesas Pessoais</h1>
+    </header>
+    <main>
+        <section>
+            <h2>Adicionar Despesa</h2>
+            <form id="expense-form">
+                <label for="type">Tipo:</label>
+                <select id="tipo" name="type" required>
+                    <option value="Alimentação">Alimentação</option>
+                    <option value="Transporte">Transporte</option>
+                    <option value="Estudos">Estudos</option>
+                </select>
+                
+                <label for="amount">Valor:</label>
+                <input type="number" id="amount" name="amount" required>
+                <select id="currency" name="currency">
+                    <option value="R$">R$</option>
+                </select>
+                
+                <button type="submit" onclick="escreverDespesas()">Adicionar</button>
+            </form>
+        </section>
+        
+        <section>
+            <h2>Lista de Despesas</h2>
+            <ul id="expense-list"></ul>
+        </section>
+        
+        <section>
+            <h2>Total de Despesas</h2>
+            <p id="total-expenses">R$ 0,00</p>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
